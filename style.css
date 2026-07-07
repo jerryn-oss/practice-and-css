@@ -9,8 +9,8 @@ header{margin-bottom: 20px;
 }
 
 /* styling of ny image */
-.my{.  
-    width: 120px;
+.my{ 
+    width: 130px;
     height: 120;
     border-radius: 50%;
     object-fit: cover;
