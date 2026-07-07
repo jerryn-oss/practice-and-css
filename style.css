@@ -1,0 +1,25 @@
+.body{font-family: Georgia, 'Times New Roman', Times, serif;
+line-height: 1.6;
+margin: 40px;
+color: #000;
+background-color: #fff;}
+
+/* my header style */
+header{margin-bottom: 20px;
+}
+
+/* styling of ny image */
+.my{.  
+    width: 120px;
+    height: 120;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* styling my h1 tag */
+.h1{
+    font-size: 2em;
+    margin: 10px;
+    font-weight: bold ;
+}
